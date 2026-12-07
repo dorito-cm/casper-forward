@@ -226,5 +226,17 @@
   "github": "https://github.com/The3Guild/GuildNet",
   "x": "https://x.com/GuildNet_",
   "featured": false
+  },
+  {
+  "name": "Baret",
+  "slug": "baret",
+  "logo": "/teams/baret/logo.png",
+  "description": "Baret is a pre-sign security wallet for Casper that explains transactions before signing, applies user-defined security rules, and adds enforceable spending limits for AI-agent payments via x402.",
+  "status": "BUILDING",
+  "latestMilestone": "Pre-Sign Security Wallet and x402 PaymentGuard Demo Released",
+  "website": "https://usebaret.com",
+  "github": "https://github.com/Aeztrest/CasperBaret",
+  "x": "https://x.com/Aeztrest",
+  "featured": false
   }
 ]
